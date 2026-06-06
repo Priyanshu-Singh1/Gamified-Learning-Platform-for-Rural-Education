@@ -6,7 +6,6 @@
   "deploy": {
     "numReplicas": 1,
     "startCommand": "node server.js",
-    "restartPolicyType": "always",
-    "restartPolicyMaxRetries": 0
+    "restartPolicyType": "ALWAYS"
   }
 }
